@@ -5,10 +5,8 @@ defmodule Bonfire.CommunityRules do
   use Bonfire.Common.Settings
   use Bonfire.Common.Localise
   use Bonfire.Common.E
-  import Untangle
   import Bonfire.Common.Modularity.DeclareHelpers
   alias Bonfire.Common.Cache
-  alias Bonfire.Common.Utils
   alias Bonfire.Common.E
   alias Bonfire.CommunityRules.Changesets
 

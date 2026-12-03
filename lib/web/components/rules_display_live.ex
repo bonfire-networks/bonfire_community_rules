@@ -2,7 +2,6 @@ defmodule Bonfire.CommunityRules.Web.RulesDisplayLive do
   use Bonfire.UI.Common.Web, :stateful_component
 
   alias Bonfire.CommunityRules
-  alias Bonfire.CommunityRules.Qualifier
 
   prop entity_id, :any, default: nil
   prop entity, :any, default: nil

@@ -3,9 +3,6 @@ defmodule Bonfire.CommunityRules.Web.RulesBuilderLive do
   use Bonfire.Common.Settings
 
   alias Bonfire.CommunityRules
-  alias Bonfire.CommunityRules.Localise
-  alias Bonfire.CommunityRules.Qualifier
-  alias Bonfire.CommunityRules.Changesets
   alias Bonfire.CommunityRules.Export
 
   prop entity, :any, default: nil
