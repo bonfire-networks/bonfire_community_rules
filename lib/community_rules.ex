@@ -19,14 +19,17 @@ defmodule Bonfire.CommunityRules do
     # ]
   )
 
-  @doc "Returns the active rules map for the local instance, or nil."
+  @doc """
+  Returns the active rules map for the local instance, or nil.
+
+  Given an entity, returns the rules map from its extra_info, or nil.
+  """
   def get_rules(id \\ Settings.instance_scope())
 
   def get_rules(id) when is_binary(id) do
     get_extra_info_by_id(id) |> get_rules()
   end
 
-  @doc "Returns the rules map from an entity's extra_info, or nil."
   def get_rules(%{extra_info: %{info: info}}) do
     e(info, "rules", nil)
   end

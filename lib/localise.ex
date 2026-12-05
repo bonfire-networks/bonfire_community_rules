@@ -29,13 +29,17 @@ defmodule Bonfire.CommunityRules.Localise do
   end
 
   @doc "Resolves display text for a custom rule using translations map, falling back to default name."
-  def custom_rule_text(%{"name" => name} = rule, locale \\ locale()) do
+  def custom_rule_text(rule, locale \\ locale())
+
+  def custom_rule_text(%{"name" => name} = rule, locale) do
     get_in(rule, ["translations", locale, "name"]) || name
   end
 
   def custom_rule_text(_, _), do: ""
 
-  def custom_rule_summary(%{"summary" => summary} = rule, locale \\ locale()) do
+  def custom_rule_summary(rule, locale \\ locale())
+
+  def custom_rule_summary(%{"summary" => summary} = rule, locale) do
     get_in(rule, ["translations", locale, "summary"]) || summary
   end
 

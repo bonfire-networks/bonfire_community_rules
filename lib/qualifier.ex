@@ -12,7 +12,9 @@ defmodule Bonfire.CommunityRules.Qualifier do
   def valid?(q), do: q in values()
 
   @doc "Returns the display label for a qualifier value string, read from config."
-  def label(value, configured_labels \\ configured_labels()) when is_binary(value) do
+  def label(value, configured_labels \\ configured_labels())
+
+  def label(value, configured_labels) when is_binary(value) do
     key = Types.maybe_to_atom(value)
     Keyword.get(configured_labels, key, value)
   rescue
