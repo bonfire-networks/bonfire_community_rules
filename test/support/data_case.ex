@@ -15,7 +15,6 @@ defmodule Bonfire.CommunityRules.DataCase do
   """
 
   use ExUnit.CaseTemplate
-  import Bonfire.CommunityRules
 
   using do
     quote do

@@ -37,8 +37,6 @@ defmodule Bonfire.CommunityRules.ConnCase do
   end
 
   setup tags do
-    import Bonfire.CommunityRules
-
     Bonfire.Common.Test.Interactive.setup_test_repo(tags)
 
     {:ok, []}

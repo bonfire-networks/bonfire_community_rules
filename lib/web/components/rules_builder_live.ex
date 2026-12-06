@@ -33,7 +33,8 @@ defmodule Bonfire.CommunityRules.Web.RulesBuilderLive do
         Settings.get(
           [:bonfire_community_rules, :template_rules],
           nil,
-          scope: if(mode == :settings, do: assigns[:settings_scope], else: entity),
+          # the template is an instance setting: an entity (an ExtraInfo) has no settings to read
+          scope: if(mode == :settings, do: assigns[:settings_scope], else: :instance),
           skip_boundary_check: true
         ) ||
         Bonfire.Common.Config.get([:bonfire_community_rules, :template_rules], [])
